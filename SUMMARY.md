@@ -58,6 +58,7 @@
   * [Summer 2025 CMU Update](fab-toolkit/diy-ald/summer-2025-cmu-update.md)
   * [Spring 2025 CMU Update](fab-toolkit/diy-ald/spring-2025-cmu-update.md)
   * [Fall 2024 CMU Update](fab-toolkit/diy-ald/fall-2024-cmu-update.md)
+* [💡 Thermal Evaporator](fab-toolkit/thermal-evaporator-v1-build-to-do.md)
 * [🕳️ Etching](fab-toolkit/etching/README.md)
   * [Plasma Etcher](fab-toolkit/etching/plasma-etcher.md)
   * [HF Jig](fab-toolkit/etching/hf-jig.md)
@@ -145,7 +146,6 @@
 ## WORKING DOCS
 
 * [⚡ DC Sputtering (WIP)](working-docs/dc-sputtering-wip.md)
-* [💡 Thermal Evaporator V1 Build (WIP)](working-docs/thermal-evaporator-v1-build-to-do.md)
 * [2D Crystal Stacking Robot (WIP)](working-docs/2d-crystal-stacking-robot-wip/README.md)
   * [Microscope Camera Module](working-docs/2d-crystal-stacking-robot-wip/microscope-camera-module.md)
   * [Central Control Software](working-docs/2d-crystal-stacking-robot-wip/central-control-software.md)
