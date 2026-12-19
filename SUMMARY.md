@@ -2,14 +2,14 @@
 
 * [Hacker Fab Documentation](README.md)
 
-## Guides
+## <i class="fa-square-info">:square-info:</i> Guides
 
 * [Contribution Guidelines](guides/required-reading-todo.md)
 * [Build-a-Fab](guides/build-a-fab-to-do.md)
 * [Filling in the Gaps - Background Resources](guides/filling-in-the-gaps-background-resources.md)
 * [Part Sourcing](guides/part-sourcing.md)
 
-## Processes
+## <i class="fa-scroll">:scroll:</i> Processes
 
 * [✨ Self Aligned NMOS](nmos-capabilities/current-fab-capabilities/README.md)
   * [March 2026 Update](nmos-capabilities/current-fab-capabilities/march-2026-update/README.md)
@@ -20,7 +20,7 @@
   * [NMOS - Polysilicon Resistors (WIP)](processes/current-fab-capabilities/nmos-polysilicon-resistors-wip.md)
 * [💻 CMOS - sputtered gate stack (WIP)](processes/cmos-sputtered-gate-stack-wip.md)
 
-## Fab Toolkit
+## <i class="fa-wrench">:wrench:</i> Fab Toolkit
 
 * [🎥 Lithography Stepper](fab-toolkit/lithography-stepper/README.md)
   * [Lithography Stepper V2.1+ Build](fab-toolkit/lithography-stepper/lithography-stepper-v2.1+-build/README.md)
@@ -107,7 +107,7 @@
     * [MOS C-V Characterization](metrology-and-characterization/electrical-characterization/c-v-characterization/mos-c-v-characterization.md)
   * [I-V Characterization](metrology-and-characterization/electrical-characterization/i-v-characterization.md)
 
-## Standard Operating Procedures
+## <i class="fa-hat-chef">:hat-chef:</i> Standard Operating Procedures
 
 * [Patterning SOP - Stepper V2](standard-operating-procedures/patterning-sop-stepper-v2/README.md)
   * [Stepper User Manual](standard-operating-procedures/patterning-sop-stepper-v2/stepper-user-manual.md)
@@ -143,7 +143,7 @@
 * [BOE chemical waste disposal SOP (UWaterloo)](standard-operating-procedures/boe-chemical-waste-disposal-sop-uwaterloo.md)
 * [Database SOP](standard-operating-procedures/database-sop.md)
 
-## WORKING DOCS
+## <i class="fa-pen">:pen:</i> WORKING DOCS
 
 * [⚡ DC Sputtering (WIP)](working-docs/dc-sputtering-wip.md)
 * [2D Crystal Stacking Robot (WIP)](working-docs/2d-crystal-stacking-robot-wip/README.md)
@@ -165,7 +165,7 @@
 * [Sputtering Gate Oxides + Metal Gate Contacts](working-docs/sputtering-gate-oxides-+-metal-gate-contacts.md)
 * [NAND + Inverter Characterization](working-docs/nand-+-inverter-characterization.md)
 
-## Individual Fab Information
+## <i class="fa-school-flag">:school-flag:</i> Individual Fab Information
 
 * [Carnegie Mellon University](individual-fab-information/carnegie-mellon-university/README.md)
   * [CMU Updates](individual-fab-information/carnegie-mellon-university/cmu-updates/README.md)
@@ -208,7 +208,8 @@
     * [Qirui (Ridge) Da Updates - Database](individual-fab-information/carnegie-mellon-university/cmu-updates/qirui-ridge-da-updates-database.md)
 * [University of Waterloo](individual-fab-information/university-of-waterloo.md)
 * [Ohio State University](individual-fab-information/ohio-state-university.md)
-* [University of California: Irvine](individual-fab-information/university-of-california-irvine.md)
+* [University of California: Irvine](individual-fab-information/university-of-california-irvine/README.md)
+  * [DIY Spincoater v3](individual-fab-information/university-of-california-irvine/diy-spincoater-v3.md)
 * [Wroclaw University of Science and Technology](individual-fab-information/wroclaw-university-of-science-and-technology.md)
 * [Indian Institute of Technology Bombay](individual-fab-information/indian-institute-of-technology-bombay.md)
 * [Case Western Reserve University](individual-fab-information/case-western-reserve-university.md)
@@ -216,7 +217,7 @@
 * [University of Illinois Urbana-Champaign](individual-fab-information/university-of-illinois-urbana-champaign.md)
 * [Georgia Institute of Technology](individual-fab-information/georgia-institute-of-technology.md)
 
-## Templates (to do)
+## <i class="fa-book-blank">:book-blank:</i> Templates (to do)
 
 * [Build Manual Template](templates-to-do/build-manual-template.md)
 * [Bought Equipment Template](templates-to-do/bought-equipment-template.md)
@@ -224,7 +225,7 @@
 * [BOM Template](templates-to-do/bom-template.md)
 * [Hardware X Template (for reference)](templates-to-do/hardware-x-template-for-reference.md)
 
-## Archive
+## <i class="fa-treasure-chest">:treasure-chest:</i> Archive
 
 * [Interferometer](archive/interferometer.md)
 * [Scanning Tunneling Microscope](archive/scanning-tunneling-microscope.md)
