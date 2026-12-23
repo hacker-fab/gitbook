@@ -216,6 +216,7 @@
 * [University of British Columbia](individual-fab-information/university-of-british-columbia.md)
 * [University of Illinois Urbana-Champaign](individual-fab-information/university-of-illinois-urbana-champaign.md)
 * [Georgia Institute of Technology](individual-fab-information/georgia-institute-of-technology.md)
+* [Olin College of Engineering](individual-fab-information/olin-college-of-engineering.md)
 
 ## <i class="fa-book-blank">:book-blank:</i> Templates (to do)
 
